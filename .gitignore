@@ -1,0 +1,9 @@
+# Data is far too large for GitHub; get it with download_ncmapss.py
+data/
+csv/
+*.h5
+*.zip
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+.claude/
