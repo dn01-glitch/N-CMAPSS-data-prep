@@ -1,0 +1,78 @@
+HDF5 array	CSV content				Columns
+W_dev, W_test	Operating and flight conditions		4
+X_s_dev, X_s_test	Physical sensor measurements		14
+X_v_dev, X_v_test	Virtual/model-derived sensors		14
+T_dev, T_test	True component-health parameters		10
+Y_dev, Y_test	Remaining useful life			1
+A_dev, A_test	Unit, cycle, flight class and health state	4
+Total		Columns in each combined CSV		47
+
+Scenario descriptors (i.e., flight data)—w.
+#	Symbol	Description			Units
+1	alt	Altitude			ft
+2	Mach	Flight Mach number		-
+3	TRA	Throttle–resolver angle		%
+4	T2	Total temperature at fan inlet	°R
+
+Measurements— 𝑥𝑠
+#	Symbol	Description			Units
+1	Wf	Fuel flow			pps
+2	Nf	Physical fan speed		rpm
+3	Nc	Physical core speed		rpm
+4	T24	Total temperature at LPC outlet	°R
+5	T30	Total temperature at HPC outlet	°R
+6	T48	Total temperature at HPT outlet	°R
+7	T50	Total temperature at LPT outlet	°R
+8	P15	Total pressure in bypass-duct	psia
+9	P2	Total pressure at fan inlet	psia
+10	P21	Total pressure at fan outlet	psia
+11	P24	Total pressure at LPC outlet	psia
+12	Ps30	Static pressure at HPC outlet	psia
+13	P40	Total pressure at burner outlet	psia
+14	P50	Total pressure at LPT outlet	psia
+
+Virtual sensors— 𝑥𝑣
+#	Symbol	Description			Units
+1	T40	Total temp. at burner outlet	°R
+2	P30	Total pressure at HPC outlet	psia
+3	P45	Total pressure at HPT outlet	psia
+4	W21	Fan flow			pps
+5	W22	Flow out of LPC			lbm/s
+6	W25	Flow into HPC			lbm/s
+7	W31	HPT coolant bleed		lbm/s
+8	W32	HPT coolant bleed		lbm/s
+9	W48	Flow out of HPT			lbm/s
+10	W50	Flow out of LPT			lbm/s
+11	SmFan	Fan stall margin		–
+12	SmLPC	LPC stall margin		–
+13	SmHPC	HPC stall margin		–
+14	phi	Ratio of fuel flow to Ps30	pps/psi
+
+Model health parameters— 𝜃
+#	Symbol	Description			Units
+1	fan_eff_mod	Fan efficiency modifier	-
+2	fan_flow_mod	Fan flow modifier	-
+3	LPC_eff_mod	LPC efficiency modifier	-
+4	LPC_flow_mod	LPC flow modifier	-
+5	HPC_eff_mod	HPC efficiency modifier	-
+6	HPC_flow_mod	HPC flow modifier	-
+7	HPT_eff_mod	HPT efficiency modifier	-
+8	HPT_flow_mod	HPT flow modifier	-
+9	LPT_eff_mod	LPT efficiency modifier	-
+10	LPT_flow_mod	HPT flow modifier	-
+
+Auxiliary data
+#	Symbol	Description			Units
+1	unit	Unit number			-
+2	cycle	Flight cycle number		-
+3	Fc	Flight class			-
+4	ℎ𝑠 	Health state			-
+
+HDF5 array	CSV content				Columns
+W_dev, W_test	Operating and flight conditions		4
+X_s_dev, X_s_test	Physical sensor measurements		14
+X_v_dev, X_v_test	Virtual/model-derived sensors		14
+T_dev, T_test	True component-health parameters		10
+Y_dev, Y_test	Remaining useful life			1
+A_dev, A_test	Unit, cycle, flight class and health state	4
+Total		Columns in each combined CSV		47
